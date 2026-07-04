@@ -23,7 +23,7 @@ export default function Contact() {
 
           {/* Email */}
           <a
-            href="mailto:parth.verma@example.com"
+            href="mailto:parth.verma2675@gmail.com"
             className="inline-flex items-center gap-4 p-5 rounded-2xl bg-white dark:bg-neutral-950 border border-neutral-200/40 dark:border-neutral-850 hover:border-brand/40 dark:hover:border-brand/40 transition-colors shadow-sm group w-full sm:w-auto"
           >
             <div className="p-3 bg-neutral-50 dark:bg-neutral-900 text-brand rounded-lg group-hover:bg-brand/10 transition-colors">
@@ -31,7 +31,7 @@ export default function Contact() {
             </div>
             <div className="text-left">
               <div className="text-xs font-semibold text-neutral-400">Email Me</div>
-              <div className="text-base font-bold text-neutral-850 dark:text-neutral-250">parth.verma@example.com</div>
+              <div className="text-base font-bold text-neutral-850 dark:text-neutral-250">parth.verma2675@gmail.com</div>
             </div>
           </a>
 
