@@ -7,7 +7,6 @@ import FeaturedProjects from './components/FeaturedProjects'
 import Experience from './components/Experience'
 import Process from './components/Process'
 import WhyWorkWithMe from './components/WhyWorkWithMe'
-import Testimonials from './components/Testimonials'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 
